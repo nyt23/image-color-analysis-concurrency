@@ -1,0 +1,4 @@
+mode,seconds,num_images,pool_workers
+serial,0.3530,52,5
+thread_pool,0.1935,52,5
+process_pool,1.3267,52,5
